@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kincaid Builders Ltd</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#222;
+    line-height:1.6;
+}
+
+header{
+    background:#000;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    z-index:1000;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#e60012;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#e60012;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:white;
+    padding:0 8%;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:65px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    color:#e60012;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+.btn{
+    background:#e60012;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:700;
+}
+
+.section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:#111;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#e60012;
+    margin-bottom:15px;
+}
+
+.about{
+    background:#f7f7f7;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:10px;
+}
+
+.stats{
+    background:#000;
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    text-align:center;
+}
+
+.stat h3{
+    color:#e60012;
+    font-size:48px;
+}
+
+.contact{
+    background:#111;
+    color:white;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#000;
+    color:#999;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.about-grid{
+    grid-template-columns:1fr;
+}
+
+.stats-grid{
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+nav{
+    display:none;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">KINCAID <span>BUILDERS</span></div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Projects</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+    <h1>Built On <span>Quality</span><br>Backed By Trust</h1>
+
+    <p>
+        Professional construction services throughout Auckland and surrounding areas.
+        Specialising in New Builds, Renovations, Decking and Formwork.
+    </p>
+
+    <a href="#" class="btn">Get Free Quote</a>
+</div>
+
+</section>
+
+<section class="section about">
+
+<div class="section-title">
+    <h2>About Us</h2>
+</div>
+
+<div class="about-grid">
+
+<div>
+    <img src="YOUR-LOGO.jpg" alt="">
+</div>
+
+<div>
+    <h3>Building Auckland's Future</h3>
+    <br>
+    <p>
+        Kincaid Builders Ltd delivers high-quality residential and commercial
+        construction services with professionalism, reliability and attention
+        to detail.
+    </p>
+
+    <br>
+
+    <p>
+        Whether it's a new build, renovation, decking project or specialist
+        formwork, our team is committed to achieving exceptional results.
+    </p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="section-title">
+    <h2>Our Services</h2>
+</div>
+
+<div class="services">
+
+<div class="card">
+    <h3>New Builds</h3>
+    <p>Complete residential and commercial construction projects.</p>
+</div>
+
+<div class="card">
+    <h3>Renovations</h3>
+    <p>Transform and modernise your property with expert craftsmanship.</p>
+</div>
+
+<div class="card">
+    <h3>Decking</h3>
+    <p>Custom outdoor living spaces built for style and durability.</p>
+</div>
+
+<div class="card">
+    <h3>Formwork</h3>
+    <p>Professional concrete and structural formwork solutions.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section stats">
+
+<div class="stats-grid">
+
+<div class="stat">
+    <h3>100%</h3>
+    <p>Commitment</p>
+</div>
+
+<div class="stat">
+    <h3>Quality</h3>
+    <p>Workmanship</p>
+</div>
+
+<div class="stat">
+    <h3>Trust</h3>
+    <p>Reliability</p>
+</div>
+
+<div class="stat">
+    <h3>NZ</h3>
+    <p>Owned & Operated</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section contact">
+
+<h2>Get Your Free Quote Today</h2>
+
+<p>📞 021 175 9809</p>
+
+<p>✉ tevita.kincaidbuilders@gmail.com</p>
+
+<p>📍 Auckland & Surrounding Areas</p>
+
+<br>
+
+<a href="#" class="btn">Contact Us</a>
+
+</section>
+
+<footer>
+© 2026 Kincaid Builders Ltd | Built On Quality. Backed By Trust.
+</footer>
+
+</body>
+</html>
